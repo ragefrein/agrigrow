@@ -1,0 +1,116 @@
+# ==============================================================================
+# AgriGrow Gitignore Configuration
+# Covers Flutter Mobile Client & Python FastAPI Backend
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# Miscellaneous & System Files
+# ------------------------------------------------------------------------------
+*.class
+*.log
+*.pyc
+*.pyo
+*.pyd
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+crashlytics-build.properties
+
+# ------------------------------------------------------------------------------
+# Environment Variables & Sensitive Credentials (CRITICAL)
+# ------------------------------------------------------------------------------
+# Mobile Client Env
+api.env
+!api.env.example
+
+# Backend Env
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Firebase & Cloud Service Private Keys
+serviceAccountKey.json
+backend/serviceAccountKey.json
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+
+# ------------------------------------------------------------------------------
+# Python & FastAPI Backend Specifics
+# ------------------------------------------------------------------------------
+backend/__pycache__/
+backend/.pytest_cache/
+backend/env/
+backend/venv/
+backend/ENV/
+backend/virtualenv/
+backend/.venv/
+backend/dist/
+backend/build/
+backend/*.egg-info/
+backend/doku_probe.py
+backend/doku_probe2.py
+
+# ------------------------------------------------------------------------------
+# Flutter/Dart/Pub related
+# ------------------------------------------------------------------------------
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Flutter Android Platform Specifics
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
+/android/local.properties
+/android/key.properties
+/android/app/google-services.json
+
+# Flutter iOS Platform Specifics
+/ios/Flutter/.last_build_id
+/ios/Flutter/Ephemeral/
+/ios/Flutter/Generated.xcconfig
+/ios/Flutter/flutter_export_environment.sh
+/ios/Runner/GeneratedPluginRegistrant.h
+/ios/Runner/GeneratedPluginRegistrant.m
+/ios/.symlinks/
+/ios/Pods/
+/ios/Podfile.lock
+/ios/Runner/GoogleService-Info.plist
+
+# Flutter Web Specifics
+/web/flutter_bootstrap.js
+
+# Firebase Configs
+/lib/firebase_options.dart
+
+# ------------------------------------------------------------------------------
+# IDEs & Text Editors
+# ------------------------------------------------------------------------------
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code related
+.vscode/
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# Local / Temporary Scratch Files
+scratch.dart
+/scratch/
+/tmp/

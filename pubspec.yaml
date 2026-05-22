@@ -1,0 +1,55 @@
+name: agrigrow
+description: "AgriGrow - Deteksi Penyakit Tanaman"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  camera: ^0.11.1
+  image: ^4.5.3
+  image_picker: ^1.1.2
+  shimmer: ^3.0.0
+  path_provider: ^2.1.5
+  flutter_dotenv: ^6.0.1
+  http: ^1.6.0
+  url_launcher: ^6.3.2
+  flutter_native_splash: ^2.4.6
+  firebase_core: ^4.9.0
+  firebase_auth: ^6.5.1
+  cloud_firestore: ^6.4.1
+  geolocator: ^9.0.2
+  google_sign_in: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo.png"
+
+flutter_native_splash:
+  color: "#ffffff"
+  image: assets/splash.png
+
+  android: true
+  ios: true
+
+  android_12:
+    image: assets/splash.png
+    color: "#ffffff"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - api.env
